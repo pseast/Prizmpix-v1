@@ -1,0 +1,353 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #333 !important;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1, h2, h3, p {
+    color: #ffffff !important;
+    font-family: 'My Font', sans-serif;
+}
+
+h4 {
+  color: #333;
+}
+
+@font-face {
+    font-family: 'My Font';
+    src: url('../typefaces/FwTRIAL-PushVAR.ttf');
+    font-weight: 100 900;
+    font-stretch: 50% 200%; 
+    font-style: normal;
+}
+
+nav.main-nav {
+  position: sticky;
+  top: 0;
+  background-color: #444;
+  color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+/* Logo */
+.logo img {
+  height: 40px;
+}
+
+.logo {
+  display: inline-block;
+  transition: transform 0.2s ease-in-out;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+/* Desktop menu */
+.desktop-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.desktop-menu li {
+  display: inline-block;
+  transition: transform 0.2s ease-in-out;
+}
+
+.desktop-menu li:hover {
+  transform: scale(1.1);
+}
+
+.desktop-menu li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Icons and mobile button */
+.nav-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  transition: transform 0.2s ease-in-out;
+  color: #fff !important; /* ensures icons like FaEnvelope stay white */
+  text-decoration: none; /* prevents default link styles */
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-icon:hover {
+  transform: scale(1.1);
+}
+
+.mobile-menu-button {
+  display: none;
+  cursor: pointer;
+}
+
+/* Mobile menu */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  padding: 10px 20px;
+  z-index: 999;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-menu li {
+  margin-bottom: 10px;
+}
+
+.mobile-menu li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Show mobile menu when toggled */
+.mobile-menu.show {
+  display: block;
+}
+
+/* Responsive rules */
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none !important;
+  }
+
+  .mobile-menu-button {
+    display: block;
+  }
+}
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.container {
+    padding: 20px;
+}
+
+.social-icon img {
+  transition: transform 0.2s;
+}
+
+.social-icon:hover img {
+  transform: scale(1.1);
+}
+
+/* contact form */
+.contact-form-card {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form-card h2 {
+  margin-top: 0;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+button[type="submit"] {
+  background-color: rgb(86, 237, 177);
+  color: #333;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: rgb(74, 207, 154);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+  border-top: 1px solid #444;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer-container > div {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  .footer-container > div:last-child {
+    margin-bottom: 0;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer-bottom > p {
+    margin-bottom: 10px;
+  }
+}
+
+/* title formationg for pages */
+.title-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px 0 20px;
+}
+
+.marquee {
+    position: relative;
+    overflow: hidden;
+}
+
+.marquee h1, .marquee p {
+    position: relative;
+    white-space: nowrap;
+    animation: marquee 25s linear infinite;
+}
+
+.marquee h1 span, .marquee p span {
+    margin-right: 100px; 
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* carousel */
+.carousel-image-container {
+  height: 400px; 
+  overflow: hidden;
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-caption-container {
+  bottom: 20px;
+}
+
+.carousel-caption-card {
+  background: linear-gradient(135deg, rgb(39, 160, 112) 0%, rgb(86, 237, 177) 100%);
+  padding: 20px;
+  border-radius: 0px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  animation: slide-down 0.5s;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+
+@keyframes slide-down {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  70% {
+    transform: translateY(10px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.carousel-caption-card h3, .carousel-caption-card p {
+  color: #333 !important;
+}
+
+.carousel-control-prev, .carousel-control-next {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.carousel-control-prev-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='%23000' width='8' height='8' viewBox='0 0 8 8'%3e%3cpath d='M5.25 0l-4 4 4 4 1.5-1.5L4.25 4l2.5-2.5L5.25 0z'/%3e%3c/svg%3e") !important;
+}
+
+.carousel-control-next-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='%23000' width='8' height='8' viewBox='0 0 8 8'%3e%3cpath d='M2.75 0l-1.5 1.5L3.75 4l-2.5 2.5L2.75 8l4-4-4-4z'/%3e%3c/svg%3e") !important;
+}
+
+.carousel-control-prev, .carousel-control-next {
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
